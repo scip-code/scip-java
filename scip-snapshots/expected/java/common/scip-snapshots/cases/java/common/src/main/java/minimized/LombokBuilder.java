@@ -28,6 +28,44 @@
 //^^^^^^^^^^^^^^^ reference scip-java maven jdk 17 java/lang/Override#
 // ^^^^^^ reference scip-java maven . . lombok/
 //        ^^^^^^^ reference scip-java maven . . lombok/Builder#
+//               ^ definition scip-java maven . . minimized/Hello#HelloBuilder#build(). 1:4
+//                 kind Method
+//                 display_name build
+//                 signature_documentation
+//                 > @SuppressWarnings("all")
+//                 > @Generated
+//                 > public Hello build()
+//               ^ definition scip-java maven . . minimized/Hello#builder(). 1:6
+//                 kind StaticMethod
+//                 display_name builder
+//                 signature_documentation
+//                 > @SuppressWarnings("all")
+//                 > @Generated
+//                 > public static HelloBuilder builder()
+//               ^ definition scip-java maven . . minimized/Hello#HelloBuilder#toString(). 1:7
+//                 kind Method
+//                 display_name toString
+//                 signature_documentation
+//                 > @Override
+//                 > @SuppressWarnings("all")
+//                 > @Generated
+//                 > public String toString()
+//                 relationship scip-java maven jdk 17 java/lang/Object#toString(). implementation reference
+//               ^ definition scip-java maven . . minimized/Hello#HelloBuilder# 1:11
+//                 kind Class
+//                 display_name HelloBuilder
+//                 signature_documentation
+//                 > @SuppressWarnings("all")
+//                 > @Generated
+//                 > public static class HelloBuilder
+//               ^ definition scip-java maven . . minimized/Hello#HelloBuilder#`<init>`(). 1:11
+//                 kind Constructor
+//                 display_name <init>
+//                 signature_documentation
+//                 > @SuppressWarnings("all")
+//                 > @Generated
+//                 > HelloBuilder()
+//               ^ reference scip-java maven . . minimized/Hello#HelloBuilder#`<init>`(). 1:11
 //              ⌃ enclosing_range_end scip-java maven . . minimized/Hello#HelloBuilder#build().
 //              ⌃ enclosing_range_end scip-java maven . . minimized/Hello#builder().
 //              ⌃ enclosing_range_end scip-java maven . . minimized/Hello#HelloBuilder#toString().
@@ -65,6 +103,7 @@
 //                         display_name message
 //                         signature_documentation
 //                         > final String message
+//                         enclosing_symbol scip-java maven . . minimized/Hello#`<init>`().
 //                 ^^^^^^^ definition scip-java maven . . minimized/Hello#HelloBuilder#message.
 //                         kind Field
 //                         display_name message
@@ -85,6 +124,7 @@
 //                         display_name message
 //                         signature_documentation
 //                         > final String message
+//                         enclosing_symbol scip-java maven . . minimized/Hello#HelloBuilder#message().
 //                        ⌃ enclosing_range_end scip-java maven . . minimized/Hello#message.
   }
 //⌃ enclosing_range_end scip-java maven . . minimized/Hello#

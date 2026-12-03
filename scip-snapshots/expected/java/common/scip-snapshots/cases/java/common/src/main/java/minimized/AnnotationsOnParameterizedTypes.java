@@ -78,12 +78,14 @@
 //                                                  display_name contract
 //                                                  signature_documentation
 //                                                  > Class<C> contract
+//                                                  enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypes#adapter().
 //                                                   ^^^^^ reference scip-java maven jdk 17 java/lang/Class#
 //                                                         ^ reference scip-java maven . . minimized/AnnotationsOnParameterizedTypes#adapter().[W]
 //                                                            ^^^^^^^^^^^^ definition local 1
 //                                                                         display_name wrappedClass
 //                                                                         signature_documentation
 //                                                                         > Class<W> wrappedClass
+//                                                                         enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypes#adapter().
 //                                                ⌃ enclosing_range_end local 0
 //                                                                       ⌃ enclosing_range_end local 1
 //                                                                         ⌃ enclosing_range_end scip-java maven . . minimized/AnnotationsOnParameterizedTypes#adapter().[C]
@@ -154,12 +156,14 @@
 //                                                         display_name contract
 //                                                         signature_documentation
 //                                                         > Class<C> contract
+//                                                         enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#adapter().
 //                                                          ^^^^^ reference scip-java maven jdk 17 java/lang/Class#
 //                                                                ^ reference scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#adapter().[W]
 //                                                                   ^^^^^^^^^^^^ definition local 3
 //                                                                                display_name wrappedClass
 //                                                                                signature_documentation
 //                                                                                > Class<W> wrappedClass
+//                                                                                enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#adapter().
 //                                                       ⌃ enclosing_range_end local 2
 //                                                                              ⌃ enclosing_range_end local 3
   
@@ -173,6 +177,7 @@
 //                                               display_name constructor
 //                                               signature_documentation
 //                                               > Function<InvocationHandler, C> constructor
+//                                               enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#adapter().
 //                                                 ^^^^^^^^^^^^^^ reference scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#getConstructor().
 //                                                                ^^^^^^^^ reference local 2
 //                                                                         ⌃ enclosing_range_end local 4
@@ -212,6 +217,7 @@
 //                                                                              display_name contract
 //                                                                              signature_documentation
 //                                                                              > Class<T> contract
+//                                                                              enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#getConstructor().
 //                                                                            ⌃ enclosing_range_end local 5
 //    ⌄ enclosing_range_start local 6
       @SuppressWarnings("unchecked")
@@ -226,6 +232,7 @@
 //                               signature_documentation
 //                               > @SuppressWarnings("unchecked")
 //                               > Constructor<T> constructor
+//                               enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#getConstructor().
 //                                  ^^^^^^^^^^^ reference scip-java maven jdk 17 java/lang/reflect/Constructor#
 //                                              ^ reference scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#getConstructor().[T]
 //                                                  ^^^^^^^^^^^^^^^^^ reference scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#proxyConstructors.
@@ -235,6 +242,7 @@
 //                                                                                                display_name c
 //                                                                                                signature_documentation
 //                                                                                                > Class<?> c
+//                                                                                                enclosing_symbol scip-java maven . . minimized/AnnotationsOnParameterizedTypesImpl#getConstructor().
 //                                                                                              ⌃ enclosing_range_end local 7
         return null;
       });

@@ -33,6 +33,7 @@
 //                  display_name random
 //                  signature_documentation
 //                  > Random random
+//                  enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //                        ^^^^^^ reference scip-java maven jdk 17 java/util/Random#`<init>`().
 //                                ⌃ enclosing_range_end local 0
 //    ⌄ enclosing_range_start local 1
@@ -42,6 +43,7 @@
 //           display_name a
 //           signature_documentation
 //           > byte a
+//           enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //                    ^^^^^^ reference local 0
 //                           ^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextInt().
 //                                    ⌃ enclosing_range_end local 1
@@ -52,6 +54,7 @@
 //            display_name b
 //            signature_documentation
 //            > short b
+//            enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //                      ^^^^^^ reference local 0
 //                             ^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextInt().
 //                                      ⌃ enclosing_range_end local 2
@@ -62,6 +65,7 @@
 //          display_name c
 //          signature_documentation
 //          > int c
+//          enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //            ^^^^^^ reference local 0
 //                   ^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextInt().
 //                            ⌃ enclosing_range_end local 3
@@ -72,6 +76,7 @@
 //           display_name d
 //           signature_documentation
 //           > long d
+//           enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //             ^^^^^^ reference local 0
 //                    ^^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextLong().
 //                              ⌃ enclosing_range_end local 4
@@ -82,6 +87,7 @@
 //           display_name e
 //           signature_documentation
 //           > char e
+//           enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //                    ^^^^^^ reference local 0
 //                           ^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextInt().
 //                                    ⌃ enclosing_range_end local 5
@@ -92,6 +98,7 @@
 //            display_name f
 //            signature_documentation
 //            > float f
+//            enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //                      ^^^^^^ reference local 0
 //                             ^^^^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextDouble().
 //                                         ⌃ enclosing_range_end local 6
@@ -102,6 +109,7 @@
 //             display_name g
 //             signature_documentation
 //             > double g
+//             enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //                        ^^^^^^ reference local 0
 //                               ^^^^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextDouble().
 //                                           ⌃ enclosing_range_end local 7
@@ -112,6 +120,7 @@
 //              display_name h
 //              signature_documentation
 //              > boolean h
+//              enclosing_symbol scip-java maven . . minimized/Primitives#app().
 //                ^^^^^^ reference local 0
 //                       ^^^^^^^^^^^ reference scip-java maven jdk 17 java/util/Random#nextBoolean().
 //                                    ⌃ enclosing_range_end local 8

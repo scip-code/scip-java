@@ -33,6 +33,7 @@
 //                              display_name n
 //                              signature_documentation
 //                              > int n
+//                              enclosing_symbol scip-java maven . . minimized/AnonymousClasses#app().
 //                            ⌃ enclosing_range_end local 0
 //    ⌄ enclosing_range_start local 1
       Function<Integer, Integer> fn =
@@ -44,6 +45,7 @@
 //                                  display_name fn
 //                                  signature_documentation
 //                                  > Function<Integer, Integer> fn
+//                                  enclosing_symbol scip-java maven . . minimized/AnonymousClasses#app().
           new Function<Integer, Integer>() {
 //            ^^^^^^^^ reference scip-java maven jdk 17 java/util/function/Function#
 //                     ^^^^^^^ reference scip-java maven jdk 17 java/lang/Integer#
@@ -60,12 +62,14 @@
 //                               signature_documentation
 //                               > @Override
 //                               > public Integer apply(Integer integer)
+//                               enclosing_symbol local 2
 //                               relationship scip-java maven jdk 17 java/util/function/Function#apply(). implementation reference
 //                               ^^^^^^^ reference scip-java maven jdk 17 java/lang/Integer#
 //                                       ^^^^^^^ definition local 4
 //                                               display_name integer
 //                                               signature_documentation
 //                                               > Integer integer
+//                                               enclosing_symbol local 3
 //                                             ⌃ enclosing_range_end local 4
               return integer + n;
 //                   ^^^^^^^ reference local 4

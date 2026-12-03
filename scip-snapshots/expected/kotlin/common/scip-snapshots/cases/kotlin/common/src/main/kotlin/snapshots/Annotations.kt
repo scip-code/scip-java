@@ -18,28 +18,33 @@
 //                        display_name Tagged
 //                        signature_documentation
 //                        > @Target(...) public final annotation class Tagged : Annotation
+//                        enclosing_symbol scip-java maven . . snapshots/
 //                        relationship scip-java maven . . kotlin/Annotation# implementation
 //                 ^^^^^^ definition scip-java maven . . snapshots/Tagged#`<init>`().
 //                        kind Constructor
 //                        display_name Tagged
 //                        signature_documentation
 //                        > public constructor(tag: String): Tagged
+//                        enclosing_symbol scip-java maven . . snapshots/Tagged#
 //                            ^^^ definition scip-java maven . . snapshots/Tagged#`<init>`().(tag)
 //                                kind Parameter
 //                                display_name tag
 //                                signature_documentation
 //                                > tag: String
+//                                enclosing_symbol scip-java maven . . snapshots/Tagged#`<init>`().
 //                            ^^^ definition scip-java maven . . snapshots/Tagged#tag.
 //                                kind Property
 //                                display_name tag
 //                                signature_documentation
 //                                > public final val tag: String
+//                                enclosing_symbol scip-java maven . . snapshots/Tagged#
 //                            ^^^ reference scip-java maven . . snapshots/Tagged#`<init>`().(tag)
 //                            ^^^ definition scip-java maven . . snapshots/Tagged#getTag().
 //                                kind Method
 //                                display_name tag
 //                                signature_documentation
 //                                > public get(): String
+//                                enclosing_symbol scip-java maven . . snapshots/Tagged#tag.
 //                                 ^^^^^^ reference scip-java maven . . kotlin/String#
 //                                      ⌃ enclosing_range_end scip-java maven . . snapshots/Tagged#`<init>`().(tag)
 //                                      ⌃ enclosing_range_end scip-java maven . . snapshots/Tagged#tag.
@@ -57,11 +62,13 @@
 //                       display_name AnnotatedService
 //                       signature_documentation
 //                       > @Tagged(...) public final class AnnotatedService : Any
+//                       enclosing_symbol scip-java maven . . snapshots/
 //      ^^^^^^^^^^^^^^^^ definition scip-java maven . . snapshots/AnnotatedService#`<init>`().
 //                       kind Constructor
 //                       display_name AnnotatedService
 //                       signature_documentation
 //                       > public constructor(): AnnotatedService
+//                       enclosing_symbol scip-java maven . . snapshots/AnnotatedService#
 //    ⌄ enclosing_range_start scip-java maven . . snapshots/AnnotatedService#run().
       @Tagged("run")
 //     ^^^^^^ reference scip-java maven . . snapshots/Tagged#
@@ -71,6 +78,7 @@
 //            display_name run
 //            signature_documentation
 //            > @Tagged(...) public final fun run(): String
+//            enclosing_symbol scip-java maven . . snapshots/AnnotatedService#
 //               ^^^^^^ reference scip-java maven . . kotlin/String#
 //                                ⌃ enclosing_range_end scip-java maven . . snapshots/AnnotatedService#run().
   }

@@ -14,11 +14,13 @@
 //                                   display_name DocstringSuperclass
 //                                   signature_documentation
 //                                   > public abstract class DocstringSuperclass : Any
+//                                   enclosing_symbol scip-java maven . . snapshots/
 //               ^^^^^^^^^^^^^^^^^^^ definition scip-java maven . . snapshots/DocstringSuperclass#`<init>`().
 //                                   kind Constructor
 //                                   display_name DocstringSuperclass
 //                                   signature_documentation
 //                                   > public constructor(): DocstringSuperclass
+//                                   enclosing_symbol scip-java maven . . snapshots/DocstringSuperclass#
 //                                 ⌃ enclosing_range_end scip-java maven . . snapshots/DocstringSuperclass#
 //                                 ⌃ enclosing_range_end scip-java maven . . snapshots/DocstringSuperclass#`<init>`().
 //⌄ enclosing_range_start scip-java maven . . snapshots/Docstrings#
@@ -30,6 +32,7 @@
 //                 display_name Docstrings
 //                 signature_documentation
 //                 > public final class Docstrings : DocstringSuperclass, Serializable
+//                 enclosing_symbol scip-java maven . . snapshots/
 //                 documentation
 //                 > Example class docstring.
 //                 relationship scip-java maven . . snapshots/DocstringSuperclass# implementation
@@ -39,6 +42,7 @@
 //                 display_name Docstrings
 //                 signature_documentation
 //                 > public constructor(): Docstrings
+//                 enclosing_symbol scip-java maven . . snapshots/Docstrings#
 //                 documentation
 //                 > Example class docstring.
 //                    ^^^^^^^^^^^^^^^^^^^ reference scip-java maven . . snapshots/DocstringSuperclass#
@@ -55,6 +59,7 @@
 //               display_name docstrings
 //               signature_documentation
 //               > public final fun docstrings(): Unit
+//               enclosing_symbol scip-java maven . . snapshots/
 //               documentation
 //               > Example method docstring.
 //                   ⌃ enclosing_range_end scip-java maven . . snapshots/docstrings().

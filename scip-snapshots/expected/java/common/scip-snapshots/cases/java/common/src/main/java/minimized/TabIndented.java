@@ -27,6 +27,7 @@
 //             display_name o
 //             signature_documentation
 //             > Object o
+//             enclosing_symbol scip-java maven . . minimized/TabIndented#app().
 //                   ^^^^^^ reference scip-java maven jdk 17 java/lang/Object#
 //      ⌄ enclosing_range_start local 2
         @Override
@@ -39,12 +40,14 @@
 //                            signature_documentation
 //                            > @Override
 //                            > public boolean equals(Object other)
+//                            enclosing_symbol local 1
 //                            relationship scip-java maven jdk 17 java/lang/Object#equals(). implementation reference
 //                            ^^^^^^ reference scip-java maven jdk 17 java/lang/Object#
 //                                   ^^^^^ definition local 3
 //                                         display_name other
 //                                         signature_documentation
 //                                         > Object other
+//                                         enclosing_symbol local 2
 //                                       ⌃ enclosing_range_end local 3
           return false;
         }
@@ -60,6 +63,7 @@
 //                          signature_documentation
 //                          > @Override
 //                          > public int hashCode()
+//                          enclosing_symbol local 1
 //                          relationship scip-java maven jdk 17 java/lang/Object#hashCode(). implementation reference
           return System.identityHashCode(this);
 //               ^^^^^^ reference scip-java maven jdk 17 java/lang/System#
@@ -78,6 +82,7 @@
 //                             signature_documentation
 //                             > @Override
 //                             > public String toString()
+//                             enclosing_symbol local 1
 //                             relationship scip-java maven jdk 17 java/lang/Object#toString(). implementation reference
           return "";
         }

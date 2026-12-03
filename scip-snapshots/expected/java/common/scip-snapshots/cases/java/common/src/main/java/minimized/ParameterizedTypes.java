@@ -66,6 +66,7 @@
 //                                                                              display_name list
 //                                                                              signature_documentation
 //                                                                              > List<T> list
+//                                                                              enclosing_symbol scip-java maven . . minimized/ParameterizedTypes#iteratorable().
 //                                                                            ⌃ enclosing_range_end local 0
 //                                                                                ⌃ enclosing_range_end scip-java maven . . minimized/ParameterizedTypes#iteratorable().[T]
 //                                                                                ⌃ enclosing_range_end scip-java maven . . minimized/ParameterizedTypes#iteratorable().
@@ -85,11 +86,13 @@
 //                        display_name a
 //                        signature_documentation
 //                        > A a
+//                        enclosing_symbol scip-java maven . . minimized/ParameterizedTypes#app().
 //                         ^ reference scip-java maven . . minimized/ParameterizedTypes#[B]
 //                           ^ definition local 2
 //                             display_name b
 //                             signature_documentation
 //                             > B b
+//                             enclosing_symbol scip-java maven . . minimized/ParameterizedTypes#app().
 //                      ⌃ enclosing_range_end local 1
 //                           ⌃ enclosing_range_end local 2
       return a.toString() + b;

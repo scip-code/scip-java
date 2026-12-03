@@ -56,6 +56,7 @@
 //                                       display_name exampleField
 //                                       signature_documentation
 //                                       > int exampleField
+//                                       enclosing_symbol scip-java maven . . minimized/InnerClasses#`<init>`().
 //                                     ⌃ enclosing_range_end local 0
       this.exampleField = exampleField;
 //         ^^^^^^^^^^^^ reference scip-java maven . . minimized/InnerClasses#exampleField.
@@ -140,6 +141,7 @@
 //                display_name a
 //                signature_documentation
 //                > A a
+//                enclosing_symbol scip-java maven . . minimized/InnerClasses#InnerInterface#apply().
 //              ⌃ enclosing_range_end local 1
 //                ⌃ enclosing_range_end scip-java maven . . minimized/InnerClasses#InnerInterface#apply().
     }
@@ -231,6 +233,7 @@
 //                                display_name field
 //                                signature_documentation
 //                                > int field
+//                                enclosing_symbol scip-java maven . . minimized/InnerClasses#InnerClass#`<init>`().
 //                              ⌃ enclosing_range_end local 2
         this.field = field;
 //           ^^^^^ reference scip-java maven . . minimized/InnerClasses#InnerClass#field.
@@ -272,6 +275,7 @@
 //                                         display_name integer
 //                                         signature_documentation
 //                                         > Integer integer
+//                                         enclosing_symbol scip-java maven . . minimized/InnerClasses#InnerClass#apply().
 //                                       ⌃ enclosing_range_end local 3
         return field * integer;
 //             ^^^^^ reference scip-java maven . . minimized/InnerClasses#InnerClass#field.
@@ -310,11 +314,13 @@
 //                                                                    display_name fn
 //                                                                    signature_documentation
 //                                                                    > InnerInterface<A, B> fn
+//                                                                    enclosing_symbol scip-java maven . . minimized/InnerClasses#runInnerInterface().
 //                                                                     ^ reference scip-java maven . . minimized/InnerClasses#runInnerInterface().[A]
 //                                                                       ^ definition local 5
 //                                                                         display_name a
 //                                                                         signature_documentation
 //                                                                         > A a
+//                                                                         enclosing_symbol scip-java maven . . minimized/InnerClasses#runInnerInterface().
 //                                                                  ⌃ enclosing_range_end local 4
 //                                                                       ⌃ enclosing_range_end local 5
       return fn.apply(a);
@@ -339,6 +345,7 @@
 //                                                  display_name magicEnum
 //                                                  signature_documentation
 //                                                  > InnerEnum magicEnum
+//                                                  enclosing_symbol scip-java maven . . minimized/InnerClasses#testEnum().
 //                                                ⌃ enclosing_range_end local 6
       if (System.nanoTime() > System.currentTimeMillis()) {
 //        ^^^^^^ reference scip-java maven jdk 17 java/lang/System#
@@ -407,6 +414,7 @@
 //                                      display_name fn
 //                                      signature_documentation
 //                                      > InnerInterface<String, String> fn
+//                                      enclosing_symbol scip-java maven . . minimized/InnerClasses#testAnon().
           new InnerInterface<String, String>() {
 //            ^^^^^^^^^^^^^^ reference scip-java maven . . minimized/InnerClasses#InnerInterface#
 //                           ^^^^^^ reference scip-java maven jdk 17 java/lang/String#
@@ -423,12 +431,14 @@
 //                              signature_documentation
 //                              > @Override
 //                              > public String apply(String s)
+//                              enclosing_symbol local 8
 //                              relationship scip-java maven . . minimized/InnerClasses#InnerInterface#apply(). implementation reference
 //                              ^^^^^^ reference scip-java maven jdk 17 java/lang/String#
 //                                     ^ definition local 10
 //                                       display_name s
 //                                       signature_documentation
 //                                       > String s
+//                                       enclosing_symbol local 9
 //                                     ⌃ enclosing_range_end local 10
               return s + "b";
 //                   ^ reference local 10
@@ -460,6 +470,7 @@
 //          display_name a
 //          signature_documentation
 //          > int a
+//          enclosing_symbol scip-java maven . . minimized/InnerClasses#app().
 //              ⌃ enclosing_range_end local 11
       InnerStaticClass.innerStaticMethod();
 //    ^^^^^^^^^^^^^^^^ reference scip-java maven . . minimized/InnerClasses#InnerStaticClass#
@@ -472,6 +483,7 @@
 //                              display_name innerClasses
 //                              signature_documentation
 //                              > InnerClasses innerClasses
+//                              enclosing_symbol scip-java maven . . minimized/InnerClasses#app().
 //                                    ^^^^^^^^^^^^ reference scip-java maven . . minimized/InnerClasses#`<init>`().
 //                                                 ^ reference local 11
 //                                                   ⌃ enclosing_range_end local 12
@@ -483,6 +495,7 @@
 //                          display_name innerClass
 //                          signature_documentation
 //                          > InnerClass innerClass
+//                          enclosing_symbol scip-java maven . . minimized/InnerClasses#app().
 //                            ^^^^^^^^^^^^ reference local 12
 //                                             ^^^^^^^^^^ reference scip-java maven . . minimized/InnerClasses#InnerClass#`<init>`().
 //                                                        ^ reference local 11

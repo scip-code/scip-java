@@ -65,6 +65,7 @@
 //                 display_name s
 //                 signature_documentation
 //                 > SubClasses s
+//                 enclosing_symbol scip-java maven . . minimized/SubClasses#app().
 //                       ^^^^^^^^^^ reference scip-java maven . . minimized/SubClasses#`<init>`().
 //                                   ⌃ enclosing_range_end local 0
       return s.abstractImplementation()

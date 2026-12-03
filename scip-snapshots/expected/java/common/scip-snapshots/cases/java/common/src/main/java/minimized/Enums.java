@@ -69,10 +69,12 @@
 //                     display_name value
 //                     signature_documentation
 //                     > String value
+//                     enclosing_symbol scip-java maven . . minimized/Enums#`<init>`().
 //                          ^ definition local 1
 //                            display_name a
 //                            signature_documentation
 //                            > int a
+//                            enclosing_symbol scip-java maven . . minimized/Enums#`<init>`().
 //                   ⌃ enclosing_range_end local 0
 //                          ⌃ enclosing_range_end local 1
       this.value = value;
@@ -98,6 +100,7 @@
 //               display_name all
 //               signature_documentation
 //               > String all
+//               enclosing_symbol scip-java maven . . minimized/Enums#app().
 //                 ^^^^^^ reference scip-java maven jdk 17 java/util/Arrays#
 //                        ^^^^^^ reference scip-java maven jdk 17 java/util/Arrays#stream().
 //                               ^^^^^^ reference scip-java maven . . minimized/Enums#values().
@@ -106,6 +109,7 @@
 //                                               display_name e
 //                                               signature_documentation
 //                                               > Enums e
+//                                               enclosing_symbol scip-java maven . . minimized/Enums#app().
 //                                                  ^ reference local 3
 //                                                    ^^^^^ reference scip-java maven . . minimized/Enums#value.
 //                                                           ^^^ reference scip-java maven jdk 17 java/util/stream/Stream#map().

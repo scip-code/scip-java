@@ -33,6 +33,7 @@
 //                              display_name n
 //                              signature_documentation
 //                              > int n
+//                              enclosing_symbol scip-java maven . . minimized/ForComprehensions#app().
 //                            ⌃ enclosing_range_end local 0
 //    ⌄ enclosing_range_start local 1
       List<Integer> integers = Collections.singletonList(n);
@@ -43,6 +44,7 @@
 //                           display_name integers
 //                           signature_documentation
 //                           > List<Integer> integers
+//                           enclosing_symbol scip-java maven . . minimized/ForComprehensions#app().
 //                             ^^^^^^^^^^^ reference scip-java maven jdk 17 java/util/Collections#
 //                                         ^^^^^^^^^^^^^ reference scip-java maven jdk 17 java/util/Collections#singletonList().
 //                                                       ^ reference local 0
@@ -54,6 +56,7 @@
 //               display_name result
 //               signature_documentation
 //               > int result
+//               enclosing_symbol scip-java maven . . minimized/ForComprehensions#app().
 //                  ⌃ enclosing_range_end local 2
 //         ⌄ enclosing_range_start local 3
       for (int i : integers) {
@@ -62,6 +65,7 @@
 //               display_name i
 //               signature_documentation
 //               > int i
+//               enclosing_symbol scip-java maven . . minimized/ForComprehensions#app().
 //                 ^^^^^^^^ reference local 1
 //             ⌃ enclosing_range_end local 3
         result += i;

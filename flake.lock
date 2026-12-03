@@ -81,11 +81,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1781710865,
-        "narHash": "sha256-LrzIrhyz5S3BZIsh1roFBbDvxQ3LRgyp5SaQQs8+eDo=",
+        "lastModified": 1796306424,
+        "narHash": "sha256-PXu0trUMoj441yQR6LHuH59fPpnZtVgUGyr1QA8uE9E=",
         "owner": "scip-code",
         "repo": "scip",
-        "rev": "1c8430746a2d59ca22d1de3578c3b7bd41085fe7",
+        "rev": "adc986ab802468b6eec607ddf26b2aa21e6d32c7",
         "type": "github"
       },
       "original": {
