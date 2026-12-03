@@ -12,27 +12,32 @@
 //                 display_name Overloaded
 //                 signature_documentation
 //                 > public final class Overloaded : Any
+//                 enclosing_symbol scip-java maven . . snapshots/
 //      ^^^^^^^^^^ definition scip-java maven . . snapshots/Overloaded#`<init>`().
 //                 kind Constructor
 //                 display_name Overloaded
 //                 signature_documentation
 //                 > public constructor(s: String): Overloaded
+//                 enclosing_symbol scip-java maven . . snapshots/Overloaded#
 //                     ^ definition scip-java maven . . snapshots/Overloaded#`<init>`().(s)
 //                       kind Parameter
 //                       display_name s
 //                       signature_documentation
 //                       > s: String
+//                       enclosing_symbol scip-java maven . . snapshots/Overloaded#`<init>`().
 //                     ^ definition scip-java maven . . snapshots/Overloaded#s.
 //                       kind Property
 //                       display_name s
 //                       signature_documentation
 //                       > public final val s: String
+//                       enclosing_symbol scip-java maven . . snapshots/Overloaded#
 //                     ^ reference scip-java maven . . snapshots/Overloaded#`<init>`().(s)
 //                     ^ definition scip-java maven . . snapshots/Overloaded#getS().
 //                       kind Method
 //                       display_name s
 //                       signature_documentation
 //                       > public get(): String
+//                       enclosing_symbol scip-java maven . . snapshots/Overloaded#s.
 //                        ^^^^^^ reference scip-java maven . . kotlin/String#
 //                             ⌃ enclosing_range_end scip-java maven . . snapshots/Overloaded#`<init>`().(s)
 //                             ⌃ enclosing_range_end scip-java maven . . snapshots/Overloaded#s.
@@ -46,11 +51,13 @@
 //                                           display_name Overloaded
 //                                           signature_documentation
 //                                           > public constructor(i: Int): Overloaded
+//                                           enclosing_symbol scip-java maven . . snapshots/Overloaded#
 //              ^ definition scip-java maven . . snapshots/Overloaded#`<init>`(+1).(i)
 //                kind Parameter
 //                display_name i
 //                signature_documentation
 //                > i: Int
+//                enclosing_symbol scip-java maven . . snapshots/Overloaded#`<init>`(+1).
 //                 ^^^ reference scip-java maven . . kotlin/Int#
 //                             ^ reference scip-java maven . . snapshots/Overloaded#`<init>`(+1).(i)
 //                               ^^^^^^^^ reference scip-java maven . . kotlin/Int#toString().
@@ -67,6 +74,7 @@
 //                          signature_documentation
 //                          > public final typealias OverloadedAlias = Overloaded
 //                          > 
+//                          enclosing_symbol scip-java maven . . snapshots/
 //                            ^^^^^^^^^^ reference scip-java maven . . snapshots/Overloaded#
 //                                     ⌃ enclosing_range_end scip-java maven . . snapshots/OverloadedAlias#
   
@@ -78,6 +86,7 @@
 //                       signature_documentation
 //                       > public final typealias StringIntMap = HashMap<String, Int>
 //                       > 
+//                       enclosing_symbol scip-java maven . . snapshots/
 //                         ^^^^^^^ reference scip-java maven jdk 17 java/util/HashMap#
 //                                 ^^^^^^ reference scip-java maven . . kotlin/String#
 //                                         ^^^ reference scip-java maven . . kotlin/Int#
@@ -91,6 +100,7 @@
 //                 display_name constructors
 //                 signature_documentation
 //                 > public final fun constructors(): Unit
+//                 enclosing_symbol scip-java maven . . snapshots/
     // Library constructors are numbered like javac, private ones included.
     java.io.File("a", "b")
 //  ^^^^ reference scip-java maven . . java/

@@ -30,6 +30,7 @@
 //                                        display_name args
 //                                        signature_documentation
 //                                        > String[] args
+//                                        enclosing_symbol scip-java maven . . minimized/MinimizedJavaMain#main().
 //                                      ⌃ enclosing_range_end local 0
       TypeVariables.app(new TypeVariables.CT());
 //    ^^^^^^^^^^^^^ reference scip-java maven . . minimized/TypeVariables#

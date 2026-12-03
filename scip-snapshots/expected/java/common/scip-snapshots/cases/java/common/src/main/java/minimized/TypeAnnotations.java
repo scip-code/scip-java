@@ -67,6 +67,7 @@
 //                 display_name s
 //                 signature_documentation
 //                 > String s
+//                 enclosing_symbol scip-java maven . . minimized/ClassProcessed#`<init>`().
 //                        ^^^^^^^^^^^^^^ reference scip-java maven . . minimized/TypeAnnotation#
 //                                       ^^^^^^ reference scip-java maven jdk 17 java/lang/String#`<init>`().
 //                                       ^^^^^^ reference scip-java maven jdk 17 java/lang/String#

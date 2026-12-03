@@ -124,6 +124,7 @@
 //                                               display_name t
 //                                               signature_documentation
 //                                               > T t
+//                                               enclosing_symbol scip-java maven . . minimized/TypeVariables#app().
 //                                             ⌃ enclosing_range_end local 0
       t.mI();
 //    ^ reference local 0

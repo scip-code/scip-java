@@ -71,6 +71,7 @@
 //                                          display_name n
 //                                          signature_documentation
 //                                          > int n
+//                                          enclosing_symbol scip-java maven . . minimized/Docstrings#methodParameter().
 //                                        ⌃ enclosing_range_end local 0
       return n + 42;
 //           ^ reference local 0

@@ -11,11 +11,13 @@
 //      display_name x
 //      signature_documentation
 //      > public final val x: Unit
+//      enclosing_symbol scip-java maven . . snapshots/
 //    ^ definition scip-java maven . . snapshots/getX().
 //      kind Method
 //      display_name x
 //      signature_documentation
 //      > public get(): Unit
+//      enclosing_symbol scip-java maven . . snapshots/x.
 //        ^^^^^^^^^^^ reference scip-java maven . . kotlin/collections/arrayListOf().
 //                    ^^^^^^ reference scip-java maven . . kotlin/String#
 //                              ^^^^^^^^^^^^^^ reference scip-java maven . . kotlin/collections/Iterable#forEachIndexed().
@@ -45,11 +47,13 @@
 //      display_name y
 //      signature_documentation
 //      > public final val y: ByteArray
+//      enclosing_symbol scip-java maven . . snapshots/
 //    ^ definition scip-java maven . . snapshots/getY().
 //      kind Method
 //      display_name y
 //      signature_documentation
 //      > public get(): ByteArray
+//      enclosing_symbol scip-java maven . . snapshots/y.
 //               ^^^ reference scip-java maven . . kotlin/run(+1).
 //                          ^^^^^^^^^^^ reference scip-java maven . . kotlin/text/String#toByteArray().
 //                                        ⌃ enclosing_range_end scip-java maven . . snapshots/y.
@@ -64,11 +68,13 @@
 //      display_name z
 //      signature_documentation
 //      > public final val z: Int
+//      enclosing_symbol scip-java maven . . snapshots/
 //    ^ definition scip-java maven . . snapshots/getZ().
 //      kind Method
 //      display_name z
 //      signature_documentation
 //      > public get(): Int
+//      enclosing_symbol scip-java maven . . snapshots/z.
 //        ^ reference scip-java maven . . snapshots/y.
 //        ^ reference scip-java maven . . snapshots/getY().
 //          ^^^ reference scip-java maven . . kotlin/let().
@@ -91,6 +97,7 @@
 //              display_name useLambda
 //              signature_documentation
 //              > public final fun useLambda(): Unit
+//              enclosing_symbol scip-java maven . . snapshots/
 //    ⌄ enclosing_range_start local 3
 //              ⌄ enclosing_range_start local 4
       val f = { n: Int -> n * 2 }
@@ -99,6 +106,7 @@
 //          display_name f
 //          signature_documentation
 //          > local val f: (Int) -> Int
+//          enclosing_symbol scip-java maven . . snapshots/useLambda().
 //              ^ definition local 4
 //                kind Parameter
 //                display_name n
