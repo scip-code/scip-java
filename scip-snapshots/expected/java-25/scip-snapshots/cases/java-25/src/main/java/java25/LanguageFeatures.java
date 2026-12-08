@@ -33,6 +33,7 @@
 //                                                             display_name input
 //                                                             signature_documentation
 //                                                             > Object input
+//                                                             enclosing_symbol scip-java maven . . java25/LanguageFeatures#unnamedVariablesAndPatterns().
 //                                                           ⌃ enclosing_range_end local 0
 //    ⌄ enclosing_range_start local 1
       int seen = 0;
@@ -41,6 +42,7 @@
 //             display_name seen
 //             signature_documentation
 //             > int seen
+//             enclosing_symbol scip-java maven . . java25/LanguageFeatures#unnamedVariablesAndPatterns().
 //                ⌃ enclosing_range_end local 1
       for (String _ : List.of("alpha", "beta")) {
 //         ^^^^^^ reference scip-java maven jdk 25 java/lang/String#
@@ -92,6 +94,7 @@
 //                                                   display_name value
 //                                                   signature_documentation
 //                                                   > int value
+//                                                   enclosing_symbol scip-java maven . . java25/LanguageFeatures#primitivePatterns().
 //                                                 ⌃ enclosing_range_end local 2
       return switch (value) {
 //                   ^^^^^ reference local 2
@@ -134,6 +137,7 @@
 //                              display_name input
 //                              signature_documentation
 //                              > String input
+//                              enclosing_symbol scip-java maven . . java25/LanguageFeatures#Child#`<init>`().
 //                            ⌃ enclosing_range_end local 3
 //      ⌄ enclosing_range_start local 4
         String normalized = Objects.requireNonNull(input).strip();
@@ -143,6 +147,7 @@
 //                        display_name normalized
 //                        signature_documentation
 //                        > String normalized
+//                        enclosing_symbol scip-java maven . . java25/LanguageFeatures#Child#`<init>`().
 //                          ^^^^^^^ reference scip-java maven jdk 25 java/util/Objects#
 //                                  ^^^^^^^^^^^^^^ reference scip-java maven jdk 25 java/util/Objects#requireNonNull(+1).
 //                                                 ^^^^^ reference local 3
@@ -193,6 +198,7 @@
 //                                  display_name value
 //                                  signature_documentation
 //                                  > String value
+//                                  enclosing_symbol scip-java maven . . java25/LanguageFeatures#Parent#`<init>`().
 //                                ⌃ enclosing_range_end local 5
         this.value = value;
 //           ^^^^^ reference scip-java maven . . java25/LanguageFeatures#Parent#value.
@@ -233,6 +239,7 @@
 //                                display_name start
 //                                signature_documentation
 //                                > int start
+//                                enclosing_symbol scip-java maven . . java25/LanguageFeatures#Range#`<init>`().
 //                          ^^^^^ definition scip-java maven . . java25/LanguageFeatures#Range#start.
 //                                kind Field
 //                                display_name start
@@ -242,6 +249,7 @@
 //                                         display_name end
 //                                         signature_documentation
 //                                         > int end
+//                                         enclosing_symbol scip-java maven . . java25/LanguageFeatures#Range#`<init>`().
 //                                     ^^^ definition scip-java maven . . java25/LanguageFeatures#Range#end.
 //                                         kind Field
 //                                         display_name end

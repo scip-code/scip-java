@@ -17,53 +17,63 @@
 //                display_name Suit
 //                signature_documentation
 //                > public final enum class Suit : Enum<Suit>
+//                enclosing_symbol scip-java maven . . snapshots/
 //                relationship scip-java maven . . kotlin/Enum# implementation
 //           ^^^^ definition scip-java maven . . snapshots/Suit#`<init>`().
 //                kind Constructor
 //                display_name Suit
 //                signature_documentation
 //                > private constructor(symbol: Char): Suit
+//                enclosing_symbol scip-java maven . . snapshots/Suit#
 //           ^^^^ definition scip-java maven . . snapshots/Suit#values().
 //                kind Method
 //                display_name values
 //                signature_documentation
 //                > public final static fun values(): Array<Suit>
+//                enclosing_symbol scip-java maven . . snapshots/Suit#
 //           ^^^^ definition scip-java maven . . snapshots/Suit#valueOf().
 //                kind Method
 //                display_name valueOf
 //                signature_documentation
 //                > public final static fun valueOf(value: String): Suit
+//                enclosing_symbol scip-java maven . . snapshots/Suit#
 //           ^^^^ definition scip-java maven . . snapshots/Suit#valueOf().(value)
 //                kind Parameter
 //                display_name value
 //                signature_documentation
 //                > value: String
+//                enclosing_symbol scip-java maven . . snapshots/Suit#valueOf().
 //           ^^^^ definition scip-java maven . . snapshots/Suit#entries.
 //                kind Property
 //                display_name entries
 //                signature_documentation
 //                > public final static val entries: EnumEntries<Suit>
+//                enclosing_symbol scip-java maven . . snapshots/Suit#
 //           ^^^^ definition scip-java maven . . snapshots/Suit#getEntries().
 //                kind Method
 //                display_name entries
 //                signature_documentation
 //                > public static get(): EnumEntries<Suit>
+//                enclosing_symbol scip-java maven . . snapshots/Suit#entries.
 //                    ^^^^^^ definition scip-java maven . . snapshots/Suit#`<init>`().(symbol)
 //                           kind Parameter
 //                           display_name symbol
 //                           signature_documentation
 //                           > symbol: Char
+//                           enclosing_symbol scip-java maven . . snapshots/Suit#`<init>`().
 //                    ^^^^^^ definition scip-java maven . . snapshots/Suit#symbol.
 //                           kind Property
 //                           display_name symbol
 //                           signature_documentation
 //                           > public final val symbol: Char
+//                           enclosing_symbol scip-java maven . . snapshots/Suit#
 //                    ^^^^^^ reference scip-java maven . . snapshots/Suit#`<init>`().(symbol)
 //                    ^^^^^^ definition scip-java maven . . snapshots/Suit#getSymbol().
 //                           kind Method
 //                           display_name symbol
 //                           signature_documentation
 //                           > public get(): Char
+//                           enclosing_symbol scip-java maven . . snapshots/Suit#symbol.
 //                            ^^^^ reference scip-java maven . . kotlin/Char#
 //                               ⌃ enclosing_range_end scip-java maven . . snapshots/Suit#`<init>`().(symbol)
 //                               ⌃ enclosing_range_end scip-java maven . . snapshots/Suit#symbol.
@@ -76,6 +86,7 @@
 //           display_name HEARTS
 //           signature_documentation
 //           > public final static enum entry HEARTS: Suit
+//           enclosing_symbol scip-java maven . . snapshots/Suit#
 //               ⌃ enclosing_range_end scip-java maven . . snapshots/Suit#HEARTS.
 //    ⌄ enclosing_range_start scip-java maven . . snapshots/Suit#SPADES.
       SPADES('s');
@@ -84,6 +95,7 @@
 //           display_name SPADES
 //           signature_documentation
 //           > public final static enum entry SPADES: Suit
+//           enclosing_symbol scip-java maven . . snapshots/Suit#
 //               ⌃ enclosing_range_end scip-java maven . . snapshots/Suit#SPADES.
   
 //    ⌄ enclosing_range_start scip-java maven . . snapshots/Suit#isRed().
@@ -93,6 +105,7 @@
 //              display_name isRed
 //              signature_documentation
 //              > public final fun isRed(): Boolean
+//              enclosing_symbol scip-java maven . . snapshots/Suit#
 //                 ^^^^^^^ reference scip-java maven . . kotlin/Boolean#
 //                           ^^^^^^ reference scip-java maven . . snapshots/Suit#symbol.
 //                           ^^^^^^ reference scip-java maven . . snapshots/Suit#getSymbol().
@@ -108,16 +121,19 @@
 //              display_name Companion
 //              signature_documentation
 //              > public final companion object Companion : Any
+//              enclosing_symbol scip-java maven . . snapshots/Suit#
 //    ^^^^^^^^^ definition scip-java maven . . snapshots/Suit#Companion#`<init>`().
 //              kind Constructor
 //              display_name Companion
 //              signature_documentation
 //              > private constructor(): Suit.Companion
+//              enclosing_symbol scip-java maven . . snapshots/Suit#Companion#
 //    ^^^^^^^^^ definition scip-java maven . . snapshots/Suit#Companion.
 //              kind StaticField
 //              display_name Companion
 //              signature_documentation
 //              > public final static val Companion: Suit.Companion
+//              enclosing_symbol scip-java maven . . snapshots/Suit#
 //        ⌄ enclosing_range_start scip-java maven . . snapshots/Suit#Companion#fromSymbol().
 //                       ⌄ enclosing_range_start scip-java maven . . snapshots/Suit#Companion#fromSymbol().(symbol)
 //                                                           ⌄ enclosing_range_start local 0
@@ -127,11 +143,13 @@
 //                       display_name fromSymbol
 //                       signature_documentation
 //                       > public final fun fromSymbol(symbol: Char): Suit?
+//                       enclosing_symbol scip-java maven . . snapshots/Suit#Companion#
 //                       ^^^^^^ definition scip-java maven . . snapshots/Suit#Companion#fromSymbol().(symbol)
 //                              kind Parameter
 //                              display_name symbol
 //                              signature_documentation
 //                              > symbol: Char
+//                              enclosing_symbol scip-java maven . . snapshots/Suit#Companion#fromSymbol().
 //                               ^^^^ reference scip-java maven . . kotlin/Char#
 //                                      ^^^^ reference scip-java maven . . snapshots/Suit#
 //                                              ^^^^^^^ reference scip-java maven . . snapshots/Suit#entries.
@@ -170,11 +188,13 @@
 //             display_name describe
 //             signature_documentation
 //             > public final fun describe(suit: Suit): String
+//             enclosing_symbol scip-java maven . . snapshots/
 //             ^^^^ definition scip-java maven . . snapshots/describe().(suit)
 //                  kind Parameter
 //                  display_name suit
 //                  signature_documentation
 //                  > suit: Suit
+//                  enclosing_symbol scip-java maven . . snapshots/describe().
 //                   ^^^^ reference scip-java maven . . snapshots/Suit#
 //                          ^^^^^^ reference scip-java maven . . kotlin/String#
 //                      ⌃ enclosing_range_end scip-java maven . . snapshots/describe().(suit)
@@ -185,6 +205,7 @@
 //               display_name <when-subject>
 //               signature_documentation
 //               > local val <when-subject>: Suit
+//               enclosing_symbol scip-java maven . . snapshots/describe().
 //          ^^^^ reference scip-java maven . . snapshots/describe().(suit)
 //             ⌃ enclosing_range_end local 1
           Suit.HEARTS -> "red"
@@ -212,52 +233,62 @@
 //                 display_name Color
 //                 signature_documentation
 //                 > public final enum class Color : Enum<Color>
+//                 enclosing_symbol scip-java maven . . snapshots/
 //                 relationship scip-java maven . . kotlin/Enum# implementation
 //           ^^^^^ definition scip-java maven . . snapshots/Color#`<init>`().
 //                 kind Constructor
 //                 display_name Color
 //                 signature_documentation
 //                 > private constructor(): Color
+//                 enclosing_symbol scip-java maven . . snapshots/Color#
 //           ^^^^^ definition scip-java maven . . snapshots/Color#values().
 //                 kind Method
 //                 display_name values
 //                 signature_documentation
 //                 > public final static fun values(): Array<Color>
+//                 enclosing_symbol scip-java maven . . snapshots/Color#
 //           ^^^^^ definition scip-java maven . . snapshots/Color#valueOf().
 //                 kind Method
 //                 display_name valueOf
 //                 signature_documentation
 //                 > public final static fun valueOf(value: String): Color
+//                 enclosing_symbol scip-java maven . . snapshots/Color#
 //           ^^^^^ definition scip-java maven . . snapshots/Color#valueOf().(value)
 //                 kind Parameter
 //                 display_name value
 //                 signature_documentation
 //                 > value: String
+//                 enclosing_symbol scip-java maven . . snapshots/Color#valueOf().
 //           ^^^^^ definition scip-java maven . . snapshots/Color#entries.
 //                 kind Property
 //                 display_name entries
 //                 signature_documentation
 //                 > public final static val entries: EnumEntries<Color>
+//                 enclosing_symbol scip-java maven . . snapshots/Color#
 //           ^^^^^ definition scip-java maven . . snapshots/Color#getEntries().
 //                 kind Method
 //                 display_name entries
 //                 signature_documentation
 //                 > public static get(): EnumEntries<Color>
+//                 enclosing_symbol scip-java maven . . snapshots/Color#entries.
 //                   ^^^ definition scip-java maven . . snapshots/Color#RED.
 //                       kind EnumMember
 //                       display_name RED
 //                       signature_documentation
 //                       > public final static enum entry RED: Color
+//                       enclosing_symbol scip-java maven . . snapshots/Color#
 //                        ^^^^^ definition scip-java maven . . snapshots/Color#GREEN.
 //                              kind EnumMember
 //                              display_name GREEN
 //                              signature_documentation
 //                              > public final static enum entry GREEN: Color
+//                              enclosing_symbol scip-java maven . . snapshots/Color#
 //                               ^^^^ definition scip-java maven . . snapshots/Color#BLUE.
 //                                    kind EnumMember
 //                                    display_name BLUE
 //                                    signature_documentation
 //                                    > public final static enum entry BLUE: Color
+//                                    enclosing_symbol scip-java maven . . snapshots/Color#
 //                      ⌃ enclosing_range_end scip-java maven . . snapshots/Color#RED.
 //                             ⌃ enclosing_range_end scip-java maven . . snapshots/Color#GREEN.
 //                                  ⌃ enclosing_range_end scip-java maven . . snapshots/Color#BLUE.
@@ -276,6 +307,7 @@
 //            display_name useEnum
 //            signature_documentation
 //            > public final fun useEnum(): Color
+//            enclosing_symbol scip-java maven . . snapshots/
 //               ^^^^^ reference scip-java maven . . snapshots/Color#
 //                       ^^^^^ reference scip-java maven . . snapshots/Color#
 //                             ^^^ reference scip-java maven . . snapshots/Color#RED.
@@ -294,37 +326,44 @@
 //              display_name Op
 //              signature_documentation
 //              > public final enum class Op : Enum<Op>
+//              enclosing_symbol scip-java maven . . snapshots/
 //              relationship scip-java maven . . kotlin/Enum# implementation
 //           ^^ definition scip-java maven . . snapshots/Op#`<init>`().
 //              kind Constructor
 //              display_name Op
 //              signature_documentation
 //              > private constructor(): Op
+//              enclosing_symbol scip-java maven . . snapshots/Op#
 //           ^^ definition scip-java maven . . snapshots/Op#values().
 //              kind Method
 //              display_name values
 //              signature_documentation
 //              > public final static fun values(): Array<Op>
+//              enclosing_symbol scip-java maven . . snapshots/Op#
 //           ^^ definition scip-java maven . . snapshots/Op#valueOf().
 //              kind Method
 //              display_name valueOf
 //              signature_documentation
 //              > public final static fun valueOf(value: String): Op
+//              enclosing_symbol scip-java maven . . snapshots/Op#
 //           ^^ definition scip-java maven . . snapshots/Op#valueOf().(value)
 //              kind Parameter
 //              display_name value
 //              signature_documentation
 //              > value: String
+//              enclosing_symbol scip-java maven . . snapshots/Op#valueOf().
 //           ^^ definition scip-java maven . . snapshots/Op#entries.
 //              kind Property
 //              display_name entries
 //              signature_documentation
 //              > public final static val entries: EnumEntries<Op>
+//              enclosing_symbol scip-java maven . . snapshots/Op#
 //           ^^ definition scip-java maven . . snapshots/Op#getEntries().
 //              kind Method
 //              display_name entries
 //              signature_documentation
 //              > public static get(): EnumEntries<Op>
+//              enclosing_symbol scip-java maven . . snapshots/Op#entries.
 //    ⌄ enclosing_range_start scip-java maven . . snapshots/Op#PLUS.
 //    ⌄ enclosing_range_start local 2
 //    ⌄ enclosing_range_start local 3
@@ -335,17 +374,20 @@
 //         display_name PLUS
 //         signature_documentation
 //         > public final static enum entry PLUS: Op
+//         enclosing_symbol scip-java maven . . snapshots/Op#
 //    ^^^^ definition local 2
 //         kind Class
 //         display_name <anonymous>
 //         signature_documentation
 //         > object : Op
+//         enclosing_symbol scip-java maven . . snapshots/Op#PLUS.
 //         relationship scip-java maven . . snapshots/Op# implementation
 //    ^^^^ definition local 3
 //         kind Constructor
 //         display_name PLUS
 //         signature_documentation
 //         > private constructor(): <anonymous>
+//         enclosing_symbol local 2
 //        ⌄ enclosing_range_start local 4
 //                           ⌄ enclosing_range_start local 5
 //                                   ⌄ enclosing_range_start local 6
@@ -355,18 +397,21 @@
 //                           display_name apply
 //                           signature_documentation
 //                           > public open override fun apply(a: Int, b: Int): Int
+//                           enclosing_symbol local 2
 //                           relationship scip-java maven . . snapshots/Op#apply(). implementation
 //                           ^ definition local 5
 //                             kind Parameter
 //                             display_name a
 //                             signature_documentation
 //                             > a: Int
+//                             enclosing_symbol local 4
 //                              ^^^ reference scip-java maven . . kotlin/Int#
 //                                   ^ definition local 6
 //                                     kind Parameter
 //                                     display_name b
 //                                     signature_documentation
 //                                     > b: Int
+//                                     enclosing_symbol local 4
 //                                      ^^^ reference scip-java maven . . kotlin/Int#
 //                                             ^ reference local 5
 //                                               ^ reference scip-java maven . . kotlin/Int#plus(+2).
@@ -389,17 +434,20 @@
 //                       signature_documentation
 //                       > public abstract fun apply(a: Int, b: Int): Int
 //                       > 
+//                       enclosing_symbol scip-java maven . . snapshots/Op#
 //                       ^ definition scip-java maven . . snapshots/Op#apply().(a)
 //                         kind Parameter
 //                         display_name a
 //                         signature_documentation
 //                         > a: Int
+//                         enclosing_symbol scip-java maven . . snapshots/Op#apply().
 //                          ^^^ reference scip-java maven . . kotlin/Int#
 //                               ^ definition scip-java maven . . snapshots/Op#apply().(b)
 //                                 kind Parameter
 //                                 display_name b
 //                                 signature_documentation
 //                                 > b: Int
+//                                 enclosing_symbol scip-java maven . . snapshots/Op#apply().
 //                                  ^^^ reference scip-java maven . . kotlin/Int#
 //                                        ^^^ reference scip-java maven . . kotlin/Int#
 //                            ⌃ enclosing_range_end scip-java maven . . snapshots/Op#apply().(a)

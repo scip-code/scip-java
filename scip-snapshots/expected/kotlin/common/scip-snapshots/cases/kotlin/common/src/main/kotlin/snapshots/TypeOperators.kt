@@ -9,11 +9,13 @@
 //                  display_name typeOperators
 //                  signature_documentation
 //                  > public final fun typeOperators(x: Any): Unit
+//                  enclosing_symbol scip-java maven . . snapshots/
 //                  ^ definition scip-java maven . . snapshots/typeOperators().(x)
 //                    kind Parameter
 //                    display_name x
 //                    signature_documentation
 //                    > x: Any
+//                    enclosing_symbol scip-java maven . . snapshots/typeOperators().
 //                     ^^^ reference scip-java maven . . kotlin/Any#
 //                       ⌃ enclosing_range_end scip-java maven . . snapshots/typeOperators().(x)
 //          ⌄ enclosing_range_start local 0
@@ -23,6 +25,7 @@
 //            display_name <when-subject>
 //            signature_documentation
 //            > local val <when-subject>: Any
+//            enclosing_symbol scip-java maven . . snapshots/typeOperators().
 //          ^ reference scip-java maven . . snapshots/typeOperators().(x)
 //          ⌃ enclosing_range_end local 0
           is Int -> true
@@ -42,11 +45,13 @@
 //              display_name Wrapper
 //              signature_documentation
 //              > public final class Wrapper : Any
+//              enclosing_symbol scip-java maven . . snapshots/
 //      ^^^^^^^ definition scip-java maven . . snapshots/Wrapper#`<init>`().
 //              kind Constructor
 //              display_name Wrapper
 //              signature_documentation
 //              > public constructor(): Wrapper
+//              enclosing_symbol scip-java maven . . snapshots/Wrapper#
 //            ⌃ enclosing_range_end scip-java maven . . snapshots/Wrapper#
 //            ⌃ enclosing_range_end scip-java maven . . snapshots/Wrapper#`<init>`().
   
@@ -58,11 +63,13 @@
 //             display_name classify
 //             signature_documentation
 //             > public final fun classify(x: Any): Unit
+//             enclosing_symbol scip-java maven . . snapshots/
 //             ^ definition scip-java maven . . snapshots/classify().(x)
 //               kind Parameter
 //               display_name x
 //               signature_documentation
 //               > x: Any
+//               enclosing_symbol scip-java maven . . snapshots/classify().
 //                ^^^ reference scip-java maven . . kotlin/Any#
 //                  ⌃ enclosing_range_end scip-java maven . . snapshots/classify().(x)
       if (x is Wrapper) {}
@@ -75,6 +82,7 @@
 //          display_name s
 //          signature_documentation
 //          > local val s: String?
+//          enclosing_symbol scip-java maven . . snapshots/classify().
 //            ^ reference scip-java maven . . snapshots/classify().(x)
 //                  ^^^^^^ reference scip-java maven . . kotlin/String#
 //                       ⌃ enclosing_range_end local 1
@@ -85,6 +93,7 @@
 //          display_name w
 //          signature_documentation
 //          > local val w: Wrapper
+//          enclosing_symbol scip-java maven . . snapshots/classify().
 //            ^ reference scip-java maven . . snapshots/classify().(x)
 //                 ^^^^^^^ reference scip-java maven . . snapshots/Wrapper#
 //                       ⌃ enclosing_range_end local 2

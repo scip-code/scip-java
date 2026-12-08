@@ -132,6 +132,7 @@
 //                  display_name fields
 //                  signature_documentation
 //                  > Fields fields
+//                  enclosing_symbol scip-java maven . . minimized/Fields#app().
 //                        ^^^^^^ reference scip-java maven . . minimized/Fields#`<init>`().
 //                                ⌃ enclosing_range_end local 0
 //    ⌄ enclosing_range_start local 1
@@ -142,6 +143,7 @@
 //                            display_name innerFields
 //                            signature_documentation
 //                            > InnerFields innerFields
+//                            enclosing_symbol scip-java maven . . minimized/Fields#app().
 //                              ^^^^^^ reference local 0
 //                                         ^^^^^^^^^^^ reference scip-java maven . . minimized/Fields#InnerFields#`<init>`().
 //                                                      ⌃ enclosing_range_end local 1
@@ -153,6 +155,7 @@
 //                                        display_name innerStaticFields
 //                                        signature_documentation
 //                                        > InnerStaticFields innerStaticFields
+//                                        enclosing_symbol scip-java maven . . minimized/Fields#app().
 //                                              ^^^^^^^^^^^^^^^^^ reference scip-java maven . . minimized/Fields#InnerStaticFields#`<init>`().
 //                                                                 ⌃ enclosing_range_end local 2
       return String.valueOf(fields.privateField)

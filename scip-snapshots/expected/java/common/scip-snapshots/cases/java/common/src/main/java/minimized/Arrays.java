@@ -27,6 +27,7 @@
 //            display_name a
 //            signature_documentation
 //            > int[] a
+//            enclosing_symbol scip-java maven . . minimized/Arrays#app().
 //                       ⌃ enclosing_range_end local 0
 //    ⌄ enclosing_range_start local 1
       String[] b = {"1", "2", "3"};
@@ -36,6 +37,7 @@
 //               display_name b
 //               signature_documentation
 //               > String[] b
+//               enclosing_symbol scip-java maven . . minimized/Arrays#app().
 //                                ⌃ enclosing_range_end local 1
 //    ⌄ enclosing_range_start local 2
       int[][] c = {{1}, {2}, {3}};
@@ -44,6 +46,7 @@
 //              display_name c
 //              signature_documentation
 //              > int[][] c
+//              enclosing_symbol scip-java maven . . minimized/Arrays#app().
 //                               ⌃ enclosing_range_end local 2
 //    ⌄ enclosing_range_start local 3
       String[][] d = {{"1"}, {"2"}, {"3"}};
@@ -53,6 +56,7 @@
 //                 display_name d
 //                 signature_documentation
 //                 > String[][] d
+//                 enclosing_symbol scip-java maven . . minimized/Arrays#app().
 //                                        ⌃ enclosing_range_end local 3
       return b[0] + a[0] + c[1][0] + d[1][0];
 //           ^ reference local 1
