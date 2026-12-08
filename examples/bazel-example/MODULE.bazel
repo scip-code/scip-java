@@ -5,6 +5,14 @@ module(name = "scip_java_example")
 bazel_dep(name = "rules_java", version = "9.3.0")
 bazel_dep(name = "rules_jvm_external", version = "7.0")
 
+# Overrides only apply in the root module, so this repeats the one in ../../MODULE.bazel.
+# Remove it once a rules_jvm_external release includes bazelbuild/rules_jvm_external#1666.
+git_override(
+    module_name = "rules_jvm_external",
+    commit = "7008224db92bc9c18f762706f65e128857de2a34",
+    remote = "https://github.com/bazelbuild/rules_jvm_external.git",
+)
+
 bazel_dep(name = "scip_java", version = "")
 local_path_override(
     module_name = "scip_java",
