@@ -425,20 +425,14 @@ final class ScipVisitor extends TreePathScanner<Void, Void> {
   private ScipRange lineMapRange(int start, int end) {
     if (start == Diagnostic.NOPOS || end == Diagnostic.NOPOS || end <= start) return null;
     LineMap lineMap = compUnitTree.getLineMap();
-    int startLine = (int) lineMap.getLineNumber(start) - 1;
-    int startChar = (int) lineMap.getColumnNumber(start) - 1;
-    int endLine = (int) lineMap.getLineNumber(end) - 1;
-    int endChar = (int) lineMap.getColumnNumber(end) - 1;
-
-    // javac reports tab columns as if every tab were 8 spaces; correct that when
-    // the line is actually tab-indented.
-    int linePos = (int) lineMap.getPosition(lineMap.getLineNumber(start), 0);
-    if (linePos >= 0 && linePos < source.length() && source.charAt(linePos) == '\t') {
-      int count = 1;
-      while (++linePos < source.length() && source.charAt(linePos) == '\t') count++;
-      startChar -= count * 7;
-      endChar -= count * 7;
-    }
+    long startLineNumber = lineMap.getLineNumber(start);
+    long endLineNumber = lineMap.getLineNumber(end);
+    int startLine = (int) startLineNumber - 1;
+    int endLine = (int) endLineNumber - 1;
+    // Characters are UTF-16 offsets from the start of their own line. getColumnNumber is not
+    // used: with a TaskListener registered javac builds a tab-expanding LineMap (8-column stops).
+    int startChar = start - (int) lineMap.getStartPosition(startLineNumber);
+    int endChar = end - (int) lineMap.getStartPosition(endLineNumber);
 
     if (startLine == endLine) return ScipRange.singleLine(startLine, startChar, endChar);
     return ScipRange.range(startLine, startChar, endLine, endChar);
