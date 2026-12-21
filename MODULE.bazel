@@ -2,8 +2,16 @@ module(name = "scip_java")
 
 bazel_dep(name = "bazel_skylib", version = "1.9.2")
 bazel_dep(name = "protobuf", version = "36.2", repo_name = "com_google_protobuf")
-bazel_dep(name = "rules_java", version = "9.9.0")
+bazel_dep(name = "rules_java", version = "10.0.0")
 bazel_dep(name = "rules_jvm_external", version = "7.2")
+
+# rules_jvm_external 7.2 uses the compatibility_proxy extension that rules_java 10
+# removed. Remove this override once a release includes bazelbuild/rules_jvm_external#1666.
+git_override(
+    module_name = "rules_jvm_external",
+    commit = "7008224db92bc9c18f762706f65e128857de2a34",
+    remote = "https://github.com/bazelbuild/rules_jvm_external.git",
+)
 
 maven = use_extension("@rules_jvm_external//:extensions.bzl", "maven")
 maven.install(
