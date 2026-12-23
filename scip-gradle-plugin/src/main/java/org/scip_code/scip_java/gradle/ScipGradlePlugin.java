@@ -12,6 +12,7 @@ import java.util.HexFormat;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.Callable;
 import org.gradle.api.Plugin;
 import org.gradle.api.Project;
 import org.gradle.api.Task;
@@ -72,10 +73,17 @@ public class ScipGradlePlugin implements Plugin<Project> {
     String sourceRoot = rootBuild.getStartParameter().getCurrentDir().toString();
 
     // Compilation tasks we need to trigger to index all the sources we care
-    // about. Built up as we detect the java and kotlin plugins.
-    List<String> triggers = new ArrayList<>();
+    // about. Built up as we detect the java, kotlin and Android plugins.
+    List<Object> triggers = new ArrayList<>();
 
     boolean isAndroid = ANDROID_PLUGINS.stream().anyMatch(id -> project.getPlugins().hasPlugin(id));
+    if (isAndroid) {
+      // AGP registers its variant tasks after this runs, so they are picked
+      // when the task graph is built.
+      Callable<List<String>> androidTasks =
+          () -> AndroidCompileTasks.select(project.getTasks().getNames());
+      triggers.add(androidTasks);
+    }
 
     if (project.getPlugins().hasPlugin("java") || isAndroid) {
       if (!isAndroid) {
