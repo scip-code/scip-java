@@ -10,6 +10,7 @@ import java.lang.reflect.Method;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
+import java.util.List;
 import javax.tools.FileObject;
 import javax.tools.JavaFileManager;
 import javax.tools.JavaFileObject;
@@ -38,7 +39,7 @@ public class ScipJavacOptions extends ScipOptions {
     ScipJavacOptions result = new ScipJavacOptions();
 
     boolean useJavacClassesDir = false;
-    for (String arg : args) {
+    for (String arg : joinSplitValues(args)) {
       if (arg.startsWith("-targetroot:")) {
         String argValue = arg.substring("-targetroot:".length());
         if (argValue.equals(JAVAC_CLASSES_DIR_ARG)) {
@@ -96,6 +97,28 @@ public class ScipJavacOptions extends ScipOptions {
       result.errors.add(missingRequiredDirectoryOption("sourceroot"));
     }
     return result;
+  }
+
+  /**
+   * javac splits the value of {@code -Xplugin:} on whitespace, so an option whose value contains a
+   * space, such as {@code -sourceroot:/Users/me/Application Support/project}, reaches the plugin as
+   * several arguments. Every option starts with {@code -}, so an argument that does not continues
+   * the one before it. A run of whitespace in a value comes back as one space.
+   */
+  static List<String> joinSplitValues(String[] args) {
+    List<String> joined = new ArrayList<>();
+    for (String arg : args) {
+      if (arg.isEmpty()) {
+        continue;
+      }
+      if (!joined.isEmpty() && !arg.startsWith("-")) {
+        int last = joined.size() - 1;
+        joined.set(last, joined.get(last) + " " + arg);
+      } else {
+        joined.add(arg);
+      }
+    }
+    return joined;
   }
 
   private static boolean isSourcerootDefined(ScipJavacOptions options) {

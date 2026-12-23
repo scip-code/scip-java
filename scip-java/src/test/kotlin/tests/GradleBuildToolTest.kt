@@ -21,6 +21,7 @@ class GradleBuildToolTest : BuildToolHarness() {
         extraArguments: List<String> = emptyList(),
         substitutions: Map<String, String> = emptyMap(),
         runs: Int = 1,
+        workingDirectoryName: String = "workingDirectory",
     ): DynamicTest =
         checkBuild(
             "$name-gradle-$GRADLE_VERSION",
@@ -30,6 +31,7 @@ class GradleBuildToolTest : BuildToolHarness() {
             extraArguments = extraArguments,
             substitutions = substitutions,
             runs = runs,
+            workingDirectoryName = workingDirectoryName,
             initCommand = { workingDirectory ->
                 // Gradle needs a build script present to generate the wrapper;
                 // the real one is laid down afterwards from the fixture.
@@ -126,6 +128,18 @@ class GradleBuildToolTest : BuildToolHarness() {
             )
         )
         add(checkGradleBuild("basic", "gradle/basic", expectedScipFiles = 2))
+        // Regression test: javac splits the -Xplugin: value on whitespace, so a
+        // project in a directory whose path has a space (such as macOS's
+        // ~/Library/Application Support) failed with "scip-javac: unknown flag".
+        // https://github.com/scip-code/scip-java/issues/1112
+        add(
+            checkGradleBuild(
+                "path-with-spaces",
+                "gradle/basic",
+                expectedScipFiles = 2,
+                workingDirectoryName = "working directory",
+            )
+        )
         // Regression test: FAIL_ON_PROJECT_REPOS rejects project-level
         // repositories, so the plugin must not inject Maven Central/local.
         // https://github.com/scip-code/scip-java/issues/847
