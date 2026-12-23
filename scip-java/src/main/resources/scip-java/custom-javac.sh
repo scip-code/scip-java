@@ -35,4 +35,7 @@ java \
   org.scip_code.scip_java.javac.InjectScipOptions \
   "$@"
 
-javac "${JAVAC_JVM_OPTIONS[@]}" "@$NEW_JAVAC_OPTS" "${LAUNCHER_ARGS[@]}"
+# ${array[@]+"${array[@]}"} expands an empty array to nothing. Bash before 4.4,
+# such as the bash 3.2 that macOS ships, rejects a plain "${array[@]}" of an
+# empty array under set -u, so every compile failed when javac got no -J flags.
+javac ${JAVAC_JVM_OPTIONS[@]+"${JAVAC_JVM_OPTIONS[@]}"} "@$NEW_JAVAC_OPTS" ${LAUNCHER_ARGS[@]+"${LAUNCHER_ARGS[@]}"}
