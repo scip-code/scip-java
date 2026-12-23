@@ -26,5 +26,15 @@ class MavenBuildToolTest : BuildToolHarness() {
                 expectedScipFiles = 1,
                 extraArguments = listOf("--", "compile"),
             ),
+            // Regression test: javac splits the -Xplugin: value on whitespace, so
+            // a project in a directory whose path has a space failed with
+            // "scip-javac: unknown flag".
+            // https://github.com/scip-code/scip-java/issues/1112
+            checkBuild(
+                "path-with-spaces",
+                fixture = "maven/basic",
+                expectedScipFiles = 2,
+                workingDirectoryName = "working directory",
+            ),
         )
 }

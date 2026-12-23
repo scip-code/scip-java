@@ -114,6 +114,7 @@ abstract class BuildToolHarness {
         maxJdk: Int? = null,
         substitutions: Map<String, String> = emptyMap(),
         runs: Int = 1,
+        workingDirectoryName: String = "workingDirectory",
     ): DynamicTest =
         dynamicTest(name) {
             // Some build tools cap the JDK they support; skip rather than fail
@@ -125,7 +126,7 @@ abstract class BuildToolHarness {
 
             val base = newTempBase()
             try {
-                val workingDirectory = Files.createDirectories(base.resolve("workingDirectory"))
+                val workingDirectory = Files.createDirectories(base.resolve(workingDirectoryName))
                 val cacheDirectory = Files.createDirectories(base.resolve("cache"))
 
                 val init = initCommand(workingDirectory)
