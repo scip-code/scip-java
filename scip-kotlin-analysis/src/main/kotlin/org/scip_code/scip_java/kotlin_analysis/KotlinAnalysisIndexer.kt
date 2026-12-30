@@ -830,14 +830,7 @@ class KotlinAnalysisIndexer(
                 .callables(callableName)
                 .filterIsInstance<KaNamedFunctionSymbol>()
                 .firstOrNull { function ->
-                    function.isOperator &&
-                        function.valueParameters.isEmpty() &&
-                        when {
-                            function.origin == KaSymbolOrigin.SOURCE_MEMBER_GENERATED -> true
-                            function.psi is KtNamedFunction ->
-                                (function.psi as KtNamedFunction).containingClassOrObject != null
-                            else -> false
-                        }
+                    function.isOperator && function.valueParameters.isEmpty()
                 }
                 ?.let {
                     return it
