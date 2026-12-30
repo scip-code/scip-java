@@ -796,30 +796,15 @@ class KotlinAnalysisIndexer(
             destructuredClassId(destructuring)?.let { classId ->
                 val name = "component${index + 1}"
                 // `componentN` may be a member (data classes, Pair) or an extension
-                // (e.g. Map.Entry's componentN lives in kotlin.collections).
-                val isMember =
-                    with(session) {
-                        findClass(classId)
-                            ?.declaredMemberScope
-                            ?.callables(Name.identifier(name))
-                            ?.any() == true
-                    }
+                // (e.g. Map.Entry's componentN lives in kotlin.collections). Resolve the
+                // no-argument operator overload used by destructuring, including inherited
+                // members, so overloaded componentN symbols are disambiguated correctly.
                 val symbol =
-                    if (isMember) {
-                        Symbol.createGlobal(
-                            cache.classSymbol(classId),
-                            ScipSymbolDescriptor(ScipSymbolDescriptor.Kind.METHOD, name),
-                        )
-                    } else {
-                        with(session) {
-                            findTopLevelCallables(classId.packageFqName, Name.identifier(name))
-                                .firstOrNull { extension ->
-                                    (extension.receiverParameter?.returnType as? KaClassType)
-                                        ?.classId == classId
-                                }
-                                ?.let { cache.symbolForReference(session, it) }
-                        } ?: Symbol.NONE
-                    }
+                    with(session) {
+                        destructuringComponentCallable(classId, name)?.let {
+                            cache.symbolForReference(session, it)
+                        }
+                    } ?: Symbol.NONE
                 addReference(symbol, range)
             }
             addReference(cache.syntheticLocalSymbol(destructuring), range)
@@ -834,6 +819,50 @@ class KotlinAnalysisIndexer(
                         }
                 (type as? KaClassType)?.classId
             }
+
+        private fun KaSession.destructuringComponentCallable(
+            classId: ClassId,
+            name: String,
+        ): KaNamedFunctionSymbol? {
+            val callableName = Name.identifier(name)
+            val classSymbol = findClass(classId) ?: return null
+            classSymbol.declaredMemberScope
+                .callables(callableName)
+                .filterIsInstance<KaNamedFunctionSymbol>()
+                .firstOrNull { function ->
+                    function.isOperator &&
+                        function.valueParameters.isEmpty() &&
+                        when {
+                            function.origin == KaSymbolOrigin.SOURCE_MEMBER_GENERATED -> true
+                            function.psi is KtNamedFunction ->
+                                (function.psi as KtNamedFunction).containingClassOrObject != null
+                            else -> false
+                        }
+                }
+                ?.let {
+                    return it
+                }
+            findTopLevelCallables(classId.packageFqName, callableName)
+                .filterIsInstance<KaNamedFunctionSymbol>()
+                .firstOrNull { function ->
+                    function.isOperator &&
+                        function.valueParameters.isEmpty() &&
+                        (function.receiverParameter?.returnType as? KaClassType)?.classId == classId
+                }
+                ?.let {
+                    return it
+                }
+            return classSymbol.memberScope
+                .callables(callableName)
+                .filterIsInstance<KaNamedFunctionSymbol>()
+                .firstOrNull { function ->
+                    function.isOperator &&
+                        function.valueParameters.isEmpty() &&
+                        function.receiverParameter == null &&
+                        function.callableId?.classId != null &&
+                        function.callableId?.classId != classId
+                }
+        }
 
         private fun renderedExpressionType(expression: KtExpression): String =
             with(session) {

@@ -311,6 +311,80 @@ class KotlinAnalysisIndexerTest {
     }
 
     @Test
+    fun `destructuring references the no-arg operator componentN overload`(@TempDir path: Path) {
+        val code =
+            """
+            package sample
+
+            class Overload {
+                fun component1(dummy: Int): Int = dummy
+                operator fun component1(): String = "one"
+            }
+
+            data class PairLike(val first: String, val second: Int)
+
+            class Extension
+
+            operator fun Extension.component1(): String = "ext"
+
+            fun use(o: Overload, pair: PairLike, ext: Extension) {
+                val (x) = o
+                o.component1()
+                val (first, second) = pair
+                val (label) = ext
+                ext.component1()
+            }
+            """
+                .trimIndent()
+        val document = compileScip(path, code)
+        val noArgComponent = "sample/Overload#component1(+1)."
+        val dataClassComponent1 = "sample/PairLike#component1()."
+        val dataClassComponent2 = "sample/PairLike#component2()."
+        val extensionComponent = "sample/Extension#component1()."
+
+        fun referencesAt(expression: String, startOffset: Int = 0): Set<String> {
+            val line = code.lines().indexOfFirst { expression in it }
+            val lineText = code.lines()[line]
+            val start = lineText.indexOf(expression) + startOffset
+            return document.occurrencesList
+                .filter {
+                    it.singleLineRange.line == line && it.singleLineRange.startCharacter == start
+                }
+                .map { it.symbol }
+                .toSet()
+        }
+
+        val destructuringEntryRefs = referencesAt("(x)", startOffset = 1)
+        assertContains(
+            destructuringEntryRefs,
+            noArgComponent,
+            "destructuring entry should reference the no-arg operator component1",
+        )
+        assertTrue(
+            "sample/Overload#component1()." !in destructuringEntryRefs,
+            "destructuring entry must not reference the Int-parameter component1 overload",
+        )
+        assertEquals(
+            setOf(noArgComponent),
+            referencesAt("o.component1()", startOffset = "o.".length),
+            "explicit call should reference the same no-arg operator component1",
+        )
+        assertContains(references(document), dataClassComponent1)
+        assertContains(references(document), dataClassComponent2)
+        assertEquals(
+            setOf(extensionComponent),
+            referencesAt("ext.component1()", startOffset = "ext.".length),
+            "explicit extension call should reference the extension component1",
+        )
+        val extensionDestructuringRefs = referencesAt("(label)", startOffset = 1)
+        assertContains(
+            extensionDestructuringRefs,
+            extensionComponent,
+            "extension destructuring should still resolve the extension component1",
+        )
+    }
+
+    @Test
     fun `synthetic members of local classes have distinct local symbols`(@TempDir path: Path) {
         val code =
             """
