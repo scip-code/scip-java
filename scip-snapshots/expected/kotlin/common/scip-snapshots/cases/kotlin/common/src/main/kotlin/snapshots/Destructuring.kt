@@ -227,14 +227,12 @@
 //                                       display_name point
 //                                       signature_documentation
 //                                       > local val point: Point
-//                                 ^^^^^ reference scip-java maven . . kotlin/Pair#component1().
 //                                 ^^^^^ reference local 5
 //                                        ^^^^^ definition local 7
 //                                              kind Property
 //                                              display_name label
 //                                              signature_documentation
 //                                              > local val label: String
-//                                        ^^^^^ reference scip-java maven . . kotlin/Pair#component2().
 //                                        ^^^^^ reference local 5
 //                                                  ^^^^^ reference local 6
 //                                                        ^ reference scip-java maven . . snapshots/Point#x.
