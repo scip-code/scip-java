@@ -22,6 +22,15 @@ public class ScipOutputStream {
     buffer.add(bytes);
   }
 
+  /** Flushes buffered bytes and closes the underlying stream. */
+  public void close() throws IOException {
+    try {
+      flush();
+    } finally {
+      out.close();
+    }
+  }
+
   public void flush() throws IOException {
     if (isFlushing.compareAndSet(false, true)) {
       byte[] bytes = buffer.poll();
