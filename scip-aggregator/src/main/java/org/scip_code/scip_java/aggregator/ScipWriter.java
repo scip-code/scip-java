@@ -36,7 +36,7 @@ public class ScipWriter implements AutoCloseable {
 
   @Override
   public void close() throws IOException {
-    output.flush();
+    output.close();
   }
 
   public void flush() {
